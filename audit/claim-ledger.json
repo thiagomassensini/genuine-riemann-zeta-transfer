@@ -1,0 +1,44 @@
+{
+  "schema": "org.genuine-zeta-rh-transfer.claim-ledger/v1",
+  "release": "0.1.0",
+  "registry_count": 12,
+  "count": 3,
+  "status_counts": {
+    "KERNEL_CHECKED": 3
+  },
+  "claims": [
+    {
+      "id": "GZRT-ID-001",
+      "claim": "On the open critical strip, the camera-three normalization is nonzero, the canonical Genuine continuation equals Mathlib Riemann zeta, and their zero predicates transfer in both directions",
+      "status": "KERNEL_CHECKED",
+      "theorem_ids": [
+        "GZRT-001",
+        "GZRT-002",
+        "GZRT-003",
+        "GZRT-004",
+        "GZRT-005"
+      ]
+    },
+    {
+      "id": "GZRT-RH-001",
+      "claim": "Confinement of every Genuine zero in the open strip is equivalent both to strong Genuine off-line nonvanishing and to Mathlib's official RiemannHypothesis",
+      "status": "KERNEL_CHECKED",
+      "theorem_ids": [
+        "GZRT-006",
+        "GZRT-007",
+        "GZRT-008",
+        "GZRT-009",
+        "GZRT-010"
+      ]
+    },
+    {
+      "id": "GZRT-CARRY-001",
+      "claim": "The proposition that every Genuine zero annihilates the fixed camera-three carry tilt is equivalent to Mathlib RH and, when supplied as an explicit premise, promotes to Mathlib RH",
+      "status": "KERNEL_CHECKED",
+      "theorem_ids": [
+        "GZRT-011",
+        "GZRT-012"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this formalization, please cite the versioned software release."
+title: "Genuine--Zeta RH Transfer"
+type: software
+authors:
+  - family-names: Massensini
+    given-names: Thiago
+license: MIT
+version: 0.1.0
+date-released: 2026-08-12
+abstract: >-
+  A Lean 4 formalization of the exact identity between the canonical Genuine
+  continuation and Mathlib's Riemann zeta function, their common zero
+  predicate, and the precise equivalence between Genuine zero confinement,
+  native carry-tilt annihilation, and Mathlib's RiemannHypothesis.
+keywords:
+  - Lean 4
+  - formalized mathematics
+  - Riemann zeta
+  - Riemann hypothesis
+  - Genuine continuation
+  - identity theorem
+  - carry geometry
+  - critical half-abscissa
+  - reproducible proof audit
