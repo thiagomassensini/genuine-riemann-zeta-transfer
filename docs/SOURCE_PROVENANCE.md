@@ -4,25 +4,29 @@
 
 - package: `GenuineZetaRHTransfer`;
 - Lean toolchain: `v4.32.0`;
-- local release line: `0.1.0`.
+- local release line: `0.2.0`.
 
-The local source adds only the native-time zeta spelling and the final
-three-notation capstone.
+The local source adds the native-time zeta spelling, the final three-notation
+capstone, the same zero identity throughout the strip, and the transported
+off-equilibrium Green signature.
 
 ## Direct dependency
 
 - repository: `thiagomassensini/genuine-zero-uniform-atlas-energy`;
-- commit: `417dcae7bbd188a76fc065c043f24ef533062bf9`.
+- release: `v0.4.0`;
+- commit: `08b40a81e0adaed7c756e90b1817c01dbc5eb292`.
 
 The direct dependency supplies the quadratic carry shell, native parameter,
 finite native/Genuine chart identity, common native/Genuine zero theorem,
-exact vanishing atlas energy, unique optimal budget, and upstream capstone.
+exact vanishing atlas energy, unique optimal budget, tilted-center separation,
+and upstream capstone.
 
 ## Transitive analytic dependency
 
 - repository: `thiagomassensini/primos`;
 - package: `CPFormal`;
-- commit: `0c64a8366ded96a3242cbe0888c55144442c570b`.
+- release: `v0.62.0`;
+- commit: `537028681ae6a775c083a1e2fb6e67db24697b82`.
 
 `CPFormal.Analytic.CpGenuineRiemannZetaIdentification` supplies the exact
 Genuine--zeta identity used by the local capstone.
@@ -34,8 +38,9 @@ Genuine--zeta identity used by the local capstone.
 - release: `v2.1.0`.
 
 The wider theory uses this repository for the Green frame and Poisson
-external--bulk reconstruction. The present capstone does not restate that
-generic machinery or introduce a replacement for it.
+external--bulk reconstruction. The present transfer does not restate that
+generic machinery or introduce a replacement for it; it consumes the concrete
+tilted-center result already consolidated by the direct dependency.
 
 ## Mathlib
 

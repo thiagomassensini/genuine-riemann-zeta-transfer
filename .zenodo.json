@@ -1,11 +1,11 @@
 {
   "title": "Native--Genuine--Zeta Zero Identity and Uniform Atlas Energy",
-  "description": "Lean 4 capstone composing the native real-camera/Genuine zero identity, the exact Genuine--Riemann-zeta identity, and the unique structural uniform atlas-energy budget at every native phase time.",
+  "description": "Lean 4 capstone composing the native real-camera/Genuine zero identity, the exact Genuine--Riemann-zeta identity, the unique structural uniform atlas-energy budget, the whole-strip zero identity, and the off-equilibrium Green signature.",
   "upload_type": "software",
   "access_right": "open",
   "license": "MIT",
-  "version": "0.1.0",
-  "publication_date": "2026-08-12",
+  "version": "0.2.0",
+  "publication_date": "2026-08-13",
   "language": "eng",
   "creators": [
     {
@@ -25,13 +25,13 @@
   ],
   "related_identifiers": [
     {
-      "identifier": "https://github.com/thiagomassensini/genuine-zero-uniform-atlas-energy/tree/417dcae7bbd188a76fc065c043f24ef533062bf9",
+      "identifier": "https://github.com/thiagomassensini/genuine-zero-uniform-atlas-energy/tree/v0.4.0",
       "relation": "isDerivedFrom",
       "scheme": "url",
       "resource_type": "software"
     },
     {
-      "identifier": "https://github.com/thiagomassensini/primos/tree/0c64a8366ded96a3242cbe0888c55144442c570b",
+      "identifier": "https://github.com/thiagomassensini/primos/tree/v0.62.0",
       "relation": "isDerivedFrom",
       "scheme": "url",
       "resource_type": "software"

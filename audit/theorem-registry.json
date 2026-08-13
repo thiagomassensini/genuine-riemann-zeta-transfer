@@ -1,7 +1,7 @@
 {
   "schema": "org.genuine-zeta-rh-transfer.theorem-registry/v1",
-  "release": "0.1.0",
-  "count": 3,
+  "release": "0.2.0",
+  "count": 5,
   "theorems": [
     {
       "id": "GZRT-001",
@@ -17,6 +17,16 @@
       "id": "GZRT-003",
       "name": "nativeGenuineZetaZeroIdentity_with_uniqueUniformAtlasEnergyBudget",
       "qualified": "GenuineZetaRHTransfer.nativeGenuineZetaZeroIdentity_with_uniqueUniformAtlasEnergyBudget"
+    },
+    {
+      "id": "GZRT-004",
+      "name": "nativeGenuineZetaZeroIdentity_on_genuineCriticalStrip",
+      "qualified": "GenuineZetaRHTransfer.nativeGenuineZetaZeroIdentity_on_genuineCriticalStrip"
+    },
+    {
+      "id": "GZRT-005",
+      "name": "riemannZetaZero_offEquilibrium_telescopes_boundary_and_exposes_tiltedCenter",
+      "qualified": "GenuineZetaRHTransfer.riemannZetaZero_offEquilibrium_telescopes_boundary_and_exposes_tiltedCenter"
     }
   ]
 }

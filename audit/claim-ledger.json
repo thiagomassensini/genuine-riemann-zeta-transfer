@@ -1,18 +1,19 @@
 {
   "schema": "org.genuine-zeta-rh-transfer.claim-ledger/v1",
-  "release": "0.1.0",
-  "registry_count": 3,
-  "count": 3,
+  "release": "0.2.0",
+  "registry_count": 5,
+  "count": 4,
   "status_counts": {
-    "KERNEL_CHECKED": 3
+    "KERNEL_CHECKED": 4
   },
   "claims": [
     {
       "id": "GZRT-ZERO-001",
-      "claim": "At every native phase time, closure of the native real camera is equivalent to vanishing of Mathlib Riemann zeta at the corresponding native parameter",
+      "claim": "At every native phase time, closure of the native real camera is equivalent to vanishing of Mathlib Riemann zeta at the corresponding native parameter; throughout the open strip the camera-three, Genuine, and zeta predicates are one zero test",
       "status": "KERNEL_CHECKED",
       "theorem_ids": [
-        "GZRT-001"
+        "GZRT-001",
+        "GZRT-004"
       ]
     },
     {
@@ -29,6 +30,14 @@
       "status": "KERNEL_CHECKED",
       "theorem_ids": [
         "GZRT-003"
+      ]
+    },
+    {
+      "id": "GZRT-GREEN-001",
+      "claim": "At a presented Mathlib-zeta zero in the open strip away from equilibrium, literal Genuine-zeta equality transports boundary telescoping, nonzero tilted centers at every positive cutoff, and failure of total Green-flux closure without changing the zero predicate",
+      "status": "KERNEL_CHECKED",
+      "theorem_ids": [
+        "GZRT-005"
       ]
     }
   ]

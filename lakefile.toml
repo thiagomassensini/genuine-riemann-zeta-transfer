@@ -1,5 +1,5 @@
 name = "GenuineZetaRHTransfer"
-version = "0.1.0"
+version = "0.2.0"
 defaultTargets = ["GenuineZetaRHTransfer"]
 
 [[lean_lib]]
@@ -8,4 +8,4 @@ name = "GenuineZetaRHTransfer"
 [[require]]
 name = "GenuineZeroUniformAtlasEnergy"
 git = "https://github.com/thiagomassensini/genuine-zero-uniform-atlas-energy.git"
-rev = "417dcae7bbd188a76fc065c043f24ef533062bf9"
+rev = "v0.4.0"

@@ -6,12 +6,13 @@ authors:
   - family-names: Massensini
     given-names: Thiago
 license: MIT
-version: 0.1.0
-date-released: 2026-08-12
+version: 0.2.0
+date-released: 2026-08-13
 abstract: >-
   A Lean 4 capstone composing the native real-camera/Genuine zero identity,
   the exact Genuine--Riemann-zeta identity, and the unique structural uniform
-  atlas-energy budget at every native phase time.
+  atlas-energy budget at every native phase time, the same zero identity
+  throughout the open strip, and its off-equilibrium Green signature.
 keywords:
   - Lean 4
   - formalized mathematics
