@@ -111,6 +111,17 @@ G\left(\frac12+it\right)=0
 The real native camera, Genuine notation, and complex zeta notation are three
 presentations of the same vanishing computation at native phase time.
 
+The identity is not restricted to the native parametrization. For every `s`
+in the open strip, Lean now records
+
+```math
+\mathrm{NativeCameraZero}_3(s)
+\iff G(s)=0
+\iff \zeta(s)=0.
+```
+
+No condition `Re(s) = 1/2` occurs in these zero predicates.
+
 ## Final kernel-checked statement
 
 The public capstone is
@@ -118,7 +129,7 @@ The public capstone is
 ```lean
 theorem nativeGenuineZetaZeroIdentity_with_uniqueUniformAtlasEnergyBudget
     (time : ℝ) :
-    ((NativeCarryRealOperatorBoundaryClosesAt
+    ((IsNativeCarryRealOperatorZero
           3 ((1 : ℝ) / 2) time ↔
         genuineContinuation (nativeParameter time) = 0) ∧
       (genuineContinuation (nativeParameter time) = 0 ↔
@@ -141,6 +152,26 @@ theorem riemannZetaZero_hasUniqueUniformAtlasEnergyBudget
 does not use `_hzero`. This is deliberate and machine-checked: a zeta zero on
 the native line inherits the structural budget; it does not cause it.
 
+## Off-equilibrium Green signature
+
+The public theorem
+`riemannZetaZero_offEquilibrium_telescopes_boundary_and_exposes_tiltedCenter`
+is conditional on a presented zeta zero `s` in the strip with
+`Re(s) ≠ 1/2`. It proves
+
+```math
+\mathcal B_M(s)\longrightarrow0,
+\qquad
+\mathcal C_{p,M}(s)\ne0\quad(M>0),
+\qquad
+\mathcal F_{p,M}(s)\not\longrightarrow0.
+```
+
+Thus zeta vanishing remains zeta vanishing. The legs telescope, while the
+surviving Green center exposes the transverse tilt and prevents closure of the
+additional total-flux channel. The theorem neither asserts existence of an
+off-equilibrium zero nor inserts Green closure into the meaning of zero.
+
 ## Exact reading
 
 The capstone does not assert that every `time` is a zero. For each chosen
@@ -150,27 +181,29 @@ false.
 Likewise, “one zero” means one zero predicate shared by the three notations. It
 does not mean that there exists a unique real time at which vanishing occurs.
 
-`TiltedCenter.lean` is not used in this capstone. Its Green center and tilt
-factorization remain a separate structural theorem; the result consolidated
-here is specifically zero identity plus unique uniform energy budget.
+`TiltedCenter.lean` is not used to construct the unique budget or redefine the
+zero. It is imported only by the separate off-equilibrium signature theorem,
+after the zero identity has already been established.
 
-The local public API contains only the three concrete native-time theorems
-listed below.
+The local public API contains five concrete consolidation theorems listed
+below.
 
 ## Source map
 
 - [`GenuineZetaRHTransfer/Capstone.lean`](GenuineZetaRHTransfer/Capstone.lean):
-  the three local consolidation theorems;
+  the five local consolidation theorems;
 - [`docs/IDENTITY_ROUTE.md`](docs/IDENTITY_ROUTE.md): analytic identity route;
 - [`docs/CAPSTONE_ARCHITECTURE.md`](docs/CAPSTONE_ARCHITECTURE.md): exact logical
   reading of the capstone;
 - [`docs/THEOREM_MAP.md`](docs/THEOREM_MAP.md): public theorem map;
-- [`docs/SOURCE_PROVENANCE.md`](docs/SOURCE_PROVENANCE.md): exact source locks.
+- [`docs/SOURCE_PROVENANCE.md`](docs/SOURCE_PROVENANCE.md): exact source locks;
+- [`docs/RELEASE_0.2.0.md`](docs/RELEASE_0.2.0.md): audited release scope.
 
 ## Reproducible build and audit
 
-The project pins Lean and Mathlib `v4.32.0`, the Genuine repository at an exact
-commit, and its transitive `CPFormal` source at an exact commit.
+The project pins Lean and Mathlib `v4.32.0`, the Genuine energy repository at
+tag `v0.4.0` and exact commit, and its transitive `CPFormal` source at tag
+`v0.62.0` and exact commit.
 
 ```bash
 lake exe cache get

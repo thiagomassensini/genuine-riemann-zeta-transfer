@@ -81,6 +81,10 @@ N(t)
 No conversion between different zero semantics occurs. These are equivalent
 predicates obtained from literal identities already proved upstream.
 
+The release additionally records the same statement for every parameter in
+the open strip. The native camera uses the actual coordinates `s.re` and
+`s.im`; no half-abscissa condition is part of this zero identity.
+
 ## 4. The final conjunction
 
 The final theorem records
@@ -114,18 +118,28 @@ every time. It says that all three tests agree at the chosen time.
 The phrase “one zero” means one shared zero predicate. It does not assert
 existence or uniqueness of a real zero ordinate.
 
-## 6. Dependency boundary
+## 6. Off-equilibrium diagnostic channel
+
+After the zero identity is fixed, the Green theorem can diagnose a transverse
+displacement without changing that identity. At a presented zeta zero away
+from `1/2`, the boundary telescopes, every positive-cutoff tilted center is
+nonzero, and total Green flux cannot close. This statement is conditional and
+does not assert existence of such a zero.
+
+## 7. Dependency boundary
 
 The local proof uses the concrete chain
 
 ```text
 NativeGeometry -> Budget -> upstream Capstone
-                                +
-                  Genuine--zeta identity
-                                |
-                                v
-                      local final capstone
+       |                        +
+       |              Genuine--zeta identity
+       |                        |
+       |                        v
+       |              local native capstone
+       |
+       +-> TiltedCenter -> off-equilibrium zeta signature
 ```
 
-The Green tilted-center module is not a premise of this particular
-consolidation theorem.
+The Green tilted-center module is not a premise of the budget or native-time
+zero capstone. It is consumed only by the separate diagnostic theorem.

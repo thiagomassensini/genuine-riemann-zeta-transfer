@@ -35,6 +35,15 @@ G(s)=\zeta(s),
 \qquad 0<\mathrm{Re}(s)<1.
 ```
 
+Combining this literal equality with the corrected native-camera crosswalk
+gives, throughout the same strip,
+
+```math
+\mathrm{NativeCameraZero}_3(s)
+\iff G(s)=0
+\iff \zeta(s)=0.
+```
+
 ## 4. Native specialization
 
 Every native parameter satisfies
@@ -54,7 +63,15 @@ G\left(\frac12+it\right)=0
 Composing this with the imported native/Genuine zero identity proves the local
 theorem `nativeZero_iff_riemannZetaZero`.
 
-## 5. No counting detour
+## 5. Green signature without changing the zero
+
+The imported energy theorem treats a presented Genuine zero away from
+equilibrium. Its boundary still telescopes, its positive-cutoff tilted centers
+are nonzero, and its total coupled Green flux cannot close. Rewriting the
+literal equality `G(s) = ζ(s)` transports this exact conjunction to a
+presented Mathlib-zeta zero. No Green condition is added to the zero predicate.
+
+## 6. No counting detour
 
 The argument principle is unnecessary for this pointwise capstone. Literal
 equality already preserves values, zero predicates, local germs,
