@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this formalization, please cite the versioned software release."
-title: "Genuine--Zeta RH Transfer"
+title: "Native--Genuine--Zeta Zero Identity and Uniform Atlas Energy"
 type: software
 authors:
   - family-names: Massensini
@@ -9,17 +9,16 @@ license: MIT
 version: 0.1.0
 date-released: 2026-08-12
 abstract: >-
-  A Lean 4 formalization of the exact identity between the canonical Genuine
-  continuation and Mathlib's Riemann zeta function, their common zero
-  predicate, and the precise equivalence between Genuine zero confinement,
-  native carry-tilt annihilation, and Mathlib's RiemannHypothesis.
+  A Lean 4 capstone composing the native real-camera/Genuine zero identity,
+  the exact Genuine--Riemann-zeta identity, and the unique structural uniform
+  atlas-energy budget at every native phase time.
 keywords:
   - Lean 4
   - formalized mathematics
   - Riemann zeta
-  - Riemann hypothesis
   - Genuine continuation
+  - native carry geometry
+  - quadratic amplitude
+  - uniform atlas energy
   - identity theorem
-  - carry geometry
-  - critical half-abscissa
   - reproducible proof audit

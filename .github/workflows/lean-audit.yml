@@ -1,4 +1,4 @@
-name: Lean theorem audit
+name: Lean capstone audit
 
 on:
   pull_request:

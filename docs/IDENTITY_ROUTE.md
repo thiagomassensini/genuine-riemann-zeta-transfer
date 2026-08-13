@@ -1,69 +1,61 @@
-# Identity Route
+# Genuine--Zeta Identity Route
 
 ## 1. Equality on the convergence half-plane
 
-Upstream theorem `genuineDirichlet_eq_riemannZeta` identifies the original
-Genuine Dirichlet series with Mathlib's `riemannZeta` when `Re(s) > 1`.
-
-The regularized camera chart is
-
-```math
-\mathcal R_p(s)=A'_p(s)\,\zeta_1(s),
-```
-
-where the divided camera factor removes the common singularity at `s = 1`.
-Away from that removable point, Lean proves
+The imported analytic development first identifies the Genuine Dirichlet
+series with Mathlib's `riemannZeta` on the half-plane of absolute convergence.
+The corresponding regularized camera chart has the form
 
 ```math
 \mathcal R_p(s)=A_p(s)\,\zeta(s).
 ```
 
-## 2. Analytic continuation by identity
+## 2. Analytic continuation
 
 The bracketed Genuine chart and the regularized zeta chart are analytic on the
-same connected bracket half-plane. Their equality on `Re(s) > 1` is extended
-by the identity theorem in
-`bracketedDirichletChart_eq_riemannCpChart`.
+same connected domain. Their equality on a nonempty open subset is promoted
+across that domain by the identity theorem.
 
-This is the correct use of analytic identity: agreement of values on a
-nonempty open subset determines the continuation. Merely sharing a zero set
-would not determine a function.
+This is equality of functions obtained from analytic continuation, not an
+inference from coincident zero sets.
 
 ## 3. Nonvanishing normalization
 
-The Genuine quotient supplies
+The Genuine quotient also supplies
 
 ```math
-\mathcal B_3(s)=A_3(s)\,G(s).
+\mathcal B_p(s)=A_p(s)\,G(s).
 ```
 
-The local wrapper `cameraThreeNormalization_ne_zero` exposes the upstream
-proof
+The camera factor is nonzero on the open critical strip. Cancelling it yields
+the imported theorem
 
 ```math
-A_3(s)\ne0,
+G(s)=\zeta(s),
 \qquad 0<\mathrm{Re}(s)<1.
 ```
 
-Cancelling that factor yields `genuine_eq_riemannZeta`.
+## 4. Native specialization
 
-## 4. Common zero predicate
+Every native parameter satisfies
 
-The theorem `genuine_zero_iff_riemannZeta_zero` is an exact biconditional. Its
-two projections are exported separately because the direction needed for RH
-is easy to reverse accidentally:
+```math
+s(t)=\frac12+it
+```
 
-- `riemannZeta_zero_of_genuine_zero` maps a Genuine zero to a zeta zero;
-- `genuine_zero_of_riemannZeta_zero` maps a zeta zero to a Genuine zero.
+and belongs to the open strip. Substitution therefore gives
 
-To prove RH from Genuine confinement, the second direction is the one
-consumed: start with an arbitrary nontrivial zeta zero, transport it to the
-Genuine continuation, and then apply confinement.
+```math
+G\left(\frac12+it\right)=0
+\quad\Longleftrightarrow\quad
+\zeta\left(\frac12+it\right)=0.
+```
 
-## 5. Argument-principle scope
+Composing this with the imported native/Genuine zero identity proves the local
+theorem `nativeZero_iff_riemannZetaZero`.
 
-No argument-principle theorem is required for the pointwise zero transfer.
-Literal equality already preserves values, local germs, derivatives, zero
-multiplicities, and any argument-principle count on contours where those
-objects are defined. An argument-principle layer may be useful for a later
-counting theorem, but it would not supply the missing confinement implication.
+## 5. No counting detour
+
+The argument principle is unnecessary for this pointwise capstone. Literal
+equality already preserves values, zero predicates, local germs,
+multiplicities, and any contour count on which those objects are defined.

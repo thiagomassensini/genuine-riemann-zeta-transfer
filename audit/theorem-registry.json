@@ -1,67 +1,22 @@
 {
   "schema": "org.genuine-zeta-rh-transfer.theorem-registry/v1",
   "release": "0.1.0",
-  "count": 12,
+  "count": 3,
   "theorems": [
     {
       "id": "GZRT-001",
-      "name": "cameraThreeNormalization_ne_zero",
-      "qualified": "GenuineZetaRHTransfer.cameraThreeNormalization_ne_zero"
+      "name": "nativeZero_iff_riemannZetaZero",
+      "qualified": "GenuineZetaRHTransfer.nativeZero_iff_riemannZetaZero"
     },
     {
       "id": "GZRT-002",
-      "name": "genuine_eq_riemannZeta",
-      "qualified": "GenuineZetaRHTransfer.genuine_eq_riemannZeta"
+      "name": "riemannZetaZero_hasUniqueUniformAtlasEnergyBudget",
+      "qualified": "GenuineZetaRHTransfer.riemannZetaZero_hasUniqueUniformAtlasEnergyBudget"
     },
     {
       "id": "GZRT-003",
-      "name": "genuine_zero_iff_riemannZeta_zero",
-      "qualified": "GenuineZetaRHTransfer.genuine_zero_iff_riemannZeta_zero"
-    },
-    {
-      "id": "GZRT-004",
-      "name": "riemannZeta_zero_of_genuine_zero",
-      "qualified": "GenuineZetaRHTransfer.riemannZeta_zero_of_genuine_zero"
-    },
-    {
-      "id": "GZRT-005",
-      "name": "genuine_zero_of_riemannZeta_zero",
-      "qualified": "GenuineZetaRHTransfer.genuine_zero_of_riemannZeta_zero"
-    },
-    {
-      "id": "GZRT-006",
-      "name": "genuineZeroConfinement_iff_strongNonvanishing",
-      "qualified": "GenuineZetaRHTransfer.genuineZeroConfinement_iff_strongNonvanishing"
-    },
-    {
-      "id": "GZRT-007",
-      "name": "riemannHypothesis_of_genuineZeroConfinement",
-      "qualified": "GenuineZetaRHTransfer.riemannHypothesis_of_genuineZeroConfinement"
-    },
-    {
-      "id": "GZRT-008",
-      "name": "genuineZeroConfinement_of_riemannHypothesis",
-      "qualified": "GenuineZetaRHTransfer.genuineZeroConfinement_of_riemannHypothesis"
-    },
-    {
-      "id": "GZRT-009",
-      "name": "genuineZeroConfinement_iff_riemannHypothesis",
-      "qualified": "GenuineZetaRHTransfer.genuineZeroConfinement_iff_riemannHypothesis"
-    },
-    {
-      "id": "GZRT-010",
-      "name": "genuineStrongNonvanishing_iff_riemannHypothesis",
-      "qualified": "GenuineZetaRHTransfer.genuineStrongNonvanishing_iff_riemannHypothesis"
-    },
-    {
-      "id": "GZRT-011",
-      "name": "genuineZerosAnnihilateCarryTilt_iff_riemannHypothesis",
-      "qualified": "GenuineZetaRHTransfer.genuineZerosAnnihilateCarryTilt_iff_riemannHypothesis"
-    },
-    {
-      "id": "GZRT-012",
-      "name": "riemannHypothesis_of_genuineZerosAnnihilateCarryTilt",
-      "qualified": "GenuineZetaRHTransfer.riemannHypothesis_of_genuineZerosAnnihilateCarryTilt"
+      "name": "nativeGenuineZetaZeroIdentity_with_uniqueUniformAtlasEnergyBudget",
+      "qualified": "GenuineZetaRHTransfer.nativeGenuineZetaZeroIdentity_with_uniqueUniformAtlasEnergyBudget"
     }
   ]
 }

@@ -1,21 +1,24 @@
-# Genuine--Zeta RH Transfer
+# Native--Genuine--Zeta Zero Identity and Uniform Atlas Energy
 
-Lean 4 formalization of the exact analytic identification between the
-canonical Genuine continuation and Mathlib's Riemann zeta function, together
-with the precise logical transfer from Genuine zero confinement to Mathlib's
-official `RiemannHypothesis`.
+Lean 4 capstone for one positional geometry, one zero predicate, and one
+structural uniform atlas-energy budget.
 
-## The construction starts before primes and before zeta
+This repository introduces no new zero notion, confinement predicate, bridge
+structure, or spectral hypothesis. It imports the kernel-checked native
+geometry and budget, imports the exact Genuine--Riemann-zeta identity, and
+places those results in one final statement.
 
-The upstream carry geometry begins with an ordinary finite positional base
-`b > 1`. At positive depth `k`, the carry mass is
+## The geometry exists before any zero
+
+For every finite positional base `b > 1` and positive depth `k`, inverse carry
+mass is
 
 ```math
 \mu_b(k)=b^{-k}.
 ```
 
-If `b^(-k sigma)` is used as an amplitude, its quadratic energy agrees with
-that mass exactly when
+The imported quadratic-rigidity theorem proves, for every real rotation
+angle,
 
 ```math
 \left(b^{-k\sigma}\right)^2=b^{-k}
@@ -23,141 +26,146 @@ that mass exactly when
 \sigma=\frac12.
 ```
 
-This theorem is already kernel-checked for every base `b > 1`, every positive
-depth, and every real rotation angle. It has no primality assumption, complex
-function, functional equation, or operator in its statement. The order is
+No prime, special function, complex coordinate, or zero appears in that
+statement. The native parameter therefore has only phase time free:
+
+```math
+s(t)=\frac12+it.
+```
+
+The order of construction is
 
 ```text
 finite positional states
-  -> carry mass
+  -> inverse carry mass
   -> quadratic amplitude
   -> unique exponent 1/2
-  -> real camera and boundary operator
-  -> Genuine continuation
-  -> Riemann zeta identification
+  -> native real camera
+  -> Genuine notation
+  -> Riemann-zeta notation
 ```
 
-Prime indices enter later as analytic cameras. They do not select the
-quadratic exponent.
+## The imported native capstone
 
-## The identity-theorem route
-
-The imported analytic development proves the following chain.
-
-First, the regularized camera chart agrees with its zeta expression on the
-open half-plane of absolute convergence:
+`NativeGeometry.lean` proves, for every real `time`,
 
 ```math
-\mathcal R_p(s)=A_p(s)\,\zeta(s),
-\qquad \mathrm{Re}(s)>1.
+\mathrm{NativeZero}(t)
+\quad\Longleftrightarrow\quad
+G\left(\frac12+it\right)=0.
 ```
 
-Both sides are analytic on the connected bracket domain. The identity theorem
-extends their equality there. Independently, the bracketed chart factors as
+`Budget.lean` independently proves
 
 ```math
-\mathcal B_p(s)=A_p(s)\,G(s),
+\exists!\,C\in\mathbb R,\qquad
+\mathrm{IsOptimalAtlasEnergyBudget}(t,C),
 ```
 
-where `G` is the canonical Genuine continuation. On the open critical strip,
-Lean proves
+and characterizes that unique number exactly:
 
 ```math
-A_3(s)\ne0.
+\mathrm{IsOptimalAtlasEnergyBudget}(t,C)
+\quad\Longleftrightarrow\quad
+C=0.
 ```
 
-Cancellation therefore gives the stronger normalized statement
+Consequently `Capstone.lean` combines the already-proved facts as
 
 ```math
-\boxed{G(s)=\zeta(s)},
+\left[
+  \mathrm{NativeZero}(t)
+  \Longleftrightarrow
+  G\left(\frac12+it\right)=0
+\right]
+\quad\land\quad
+\left[
+  \exists!\,C,
+  \mathrm{IsOptimalAtlasEnergyBudget}(t,C)
+\right].
+```
+
+The zero does not create or improve the budget. It inherits a budget that was
+already fixed by the positional geometry.
+
+## Literal Genuine--zeta identity
+
+The imported analytic development proves equality first on the convergence
+half-plane and promotes it across the connected analytic domain by the
+identity theorem. The camera normalization is nonzero on the open critical
+strip, so cancellation yields
+
+```math
+G(s)=\zeta(s),
 \qquad 0<\mathrm{Re}(s)<1.
 ```
 
-The local theorem `genuine_zero_iff_riemannZeta_zero` packages its immediate
-consequence:
+In particular, at every native parameter,
 
 ```math
-\boxed{G(s)=0\quad\Longleftrightarrow\quad\zeta(s)=0}.
-```
-
-The older C2 notation writes an unnormalized numerator as
-`F(s) = c_0(s) zeta(s)` and separately proves that `c_0` is nonzero on the
-relevant right half-plane. The current Genuine API has already completed the
-analytic continuation and legitimate cancellation, so this repository uses
-the exact equality rather than reintroducing another normalization layer.
-
-Equality is established from agreement on an open set and analytic
-continuation. Equality of zero sets alone would not imply equality of
-functions. The argument principle is not needed for this pointwise transfer;
-once the functions are literally equal, their local zero data agree
-automatically.
-
-## Exact endpoint at Mathlib RH
-
-Define Genuine zero confinement by
-
-```math
-\forall s,
-\quad
-0<\mathrm{Re}(s)<1
-\ \land\ G(s)=0
-\quad\Longrightarrow\quad
-\mathrm{Re}(s)=\frac12.
-```
-
-Lean proves the bidirectional theorem
-
-```math
-\boxed{
-\mathrm{GenuineZeroConfinement}
+G\left(\frac12+it\right)=0
 \quad\Longleftrightarrow\quad
-\mathrm{RiemannHypothesis}.
-}
+\zeta\left(\frac12+it\right)=0.
 ```
 
-The forward proof transports a zeta zero to a Genuine zero by the exact
-identity. Mathlib's nonvanishing theorem on `Re(s) >= 1` and the functional
-equation discharge the exterior half-plane and identify the excluded trivial
-zeros. The reverse proof is immediate from the common zero predicate.
+The real native camera, Genuine notation, and complex zeta notation are three
+presentations of the same vanishing computation at native phase time.
 
-The carry-first spelling is also exact:
+## Final kernel-checked statement
 
-```math
-\boxed{
-\bigl(\text{every Genuine zero annihilates its transverse camera-three tilt}\bigr)
-\quad\Longleftrightarrow\quad
-\mathrm{RiemannHypothesis}.
-}
-```
-
-## Current status
-
-This repository closes the analytic identity, both directions of zero
-transfer, the reduction to Mathlib RH, and the equivalence with the native
-tilt formulation.
-
-It does **not** currently construct an unconditional term of
-`GenuineZerosAnnihilateCarryTilt 3 2`. The imported upstream audit identifies
-that statement as equivalent to strong off-critical nonvanishing. Therefore
-this repository does not claim an unconditional proof of RH. Its final
-one-way theorem is deliberately typed as
+The public capstone is
 
 ```lean
-theorem riemannHypothesis_of_genuineZerosAnnihilateCarryTilt
-    (hTilt : GenuineZerosAnnihilateCarryTilt 3 2) :
-    RiemannHypothesis
+theorem nativeGenuineZetaZeroIdentity_with_uniqueUniformAtlasEnergyBudget
+    (time : ℝ) :
+    ((NativeCarryRealOperatorBoundaryClosesAt
+          3 ((1 : ℝ) / 2) time ↔
+        genuineContinuation (nativeParameter time) = 0) ∧
+      (genuineContinuation (nativeParameter time) = 0 ↔
+        riemannZeta (nativeParameter time) = 0)) ∧
+    ∃! C : ℝ, IsOptimalAtlasEnergyBudget time C
 ```
 
-Here the native operator has no off-shell coordinate: it already lives at
-`sigma = 1/2`. The tilt belongs to the Genuine continuation and measures its
-transverse displacement from that native shell. This visible premise is the
-single remaining mathematical obligation. It may not be replaced by a
-certificate or structure whose field already assumes the same scalar
-Genuine-zero-to-Genuine-tilt implication.
+Its proof only composes the imported native capstone with the imported exact
+Genuine--zeta identity.
 
-See [the identity route](docs/IDENTITY_ROUTE.md), [the theorem
-map](docs/THEOREM_MAP.md), [the scope and frontier](docs/SCOPE_AND_FRONTIER.md),
-and [the exact source lock](docs/SOURCE_PROVENANCE.md).
+The companion theorem
+
+```lean
+theorem riemannZetaZero_hasUniqueUniformAtlasEnergyBudget
+    (time : ℝ)
+    (_hzero : riemannZeta (nativeParameter time) = 0) :
+    ∃! C : ℝ, IsOptimalAtlasEnergyBudget time C
+```
+
+does not use `_hzero`. This is deliberate and machine-checked: a zeta zero on
+the native line inherits the structural budget; it does not cause it.
+
+## Exact reading
+
+The capstone does not assert that every `time` is a zero. For each chosen
+`time`, the three zero tests simply give the same answer. They may all be
+false.
+
+Likewise, “one zero” means one zero predicate shared by the three notations. It
+does not mean that there exists a unique real time at which vanishing occurs.
+
+`TiltedCenter.lean` is not used in this capstone. Its Green center and tilt
+factorization remain a separate structural theorem; the result consolidated
+here is specifically zero identity plus unique uniform energy budget.
+
+The local public API contains only the three concrete native-time theorems
+listed below.
+
+## Source map
+
+- [`GenuineZetaRHTransfer/Capstone.lean`](GenuineZetaRHTransfer/Capstone.lean):
+  the three local consolidation theorems;
+- [`docs/IDENTITY_ROUTE.md`](docs/IDENTITY_ROUTE.md): analytic identity route;
+- [`docs/CAPSTONE_ARCHITECTURE.md`](docs/CAPSTONE_ARCHITECTURE.md): exact logical
+  reading of the capstone;
+- [`docs/THEOREM_MAP.md`](docs/THEOREM_MAP.md): public theorem map;
+- [`docs/SOURCE_PROVENANCE.md`](docs/SOURCE_PROVENANCE.md): exact source locks.
 
 ## Reproducible build and audit
 
@@ -173,10 +181,10 @@ lake build --wfail GenuineZetaRHTransfer.Audit
 
 The audit rejects local `sorry`, `admit`, `axiom`, and `unsafe` declarations,
 cross-checks the theorem and claim registries, validates GitHub Markdown, and
-checks the kernel dependency reports against a small foundational allowlist.
+checks the kernel dependency reports against the foundational allowlist.
 
 ## License and citation
 
-The local transfer formalization is released under the MIT License. Citation
-and planned Zenodo metadata are provided in [`CITATION.cff`](CITATION.cff) and
+The local capstone is released under the MIT License. Citation and Zenodo
+metadata are provided in [`CITATION.cff`](CITATION.cff) and
 [`.zenodo.json`](.zenodo.json).

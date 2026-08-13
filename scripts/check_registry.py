@@ -11,8 +11,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 MODULES = [
-    ROOT / "GenuineZetaRHTransfer/Identification.lean",
-    ROOT / "GenuineZetaRHTransfer/Transfer.lean",
+    ROOT / "GenuineZetaRHTransfer/Capstone.lean",
 ]
 PREFIX = "GenuineZetaRHTransfer."
 EXPECTED_GENUINE_REV = "417dcae7bbd188a76fc065c043f24ef533062bf9"
