@@ -12,5 +12,5 @@
 | GZRT-008 | `genuineZeroConfinement_of_riemannHypothesis` | Mathlib RH confines the common Genuine zeros. |
 | GZRT-009 | `genuineZeroConfinement_iff_riemannHypothesis` | Exact bidirectional endpoint. |
 | GZRT-010 | `genuineStrongNonvanishing_iff_riemannHypothesis` | Equivalent strong-nonvanishing endpoint. |
-| GZRT-011 | `genuineZerosAnnihilateCarryTilt_iff_riemannHypothesis` | Carry-first zero-to-tilt statement equals RH. |
+| GZRT-011 | `genuineZerosAnnihilateCarryTilt_iff_riemannHypothesis` | Annihilation of the transverse Genuine tilt at every Genuine zero equals RH. |
 | GZRT-012 | `riemannHypothesis_of_genuineZerosAnnihilateCarryTilt` | Explicit conditional promotion theorem. |

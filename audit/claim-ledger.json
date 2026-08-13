@@ -33,7 +33,7 @@
     },
     {
       "id": "GZRT-CARRY-001",
-      "claim": "The proposition that every Genuine zero annihilates the fixed camera-three carry tilt is equivalent to Mathlib RH and, when supplied as an explicit premise, promotes to Mathlib RH",
+      "claim": "The proposition that every Genuine zero annihilates its transverse camera-three Genuine tilt relative to the fixed native carry shell is equivalent to Mathlib RH and, when supplied as an explicit premise, promotes to Mathlib RH",
       "status": "KERNEL_CHECKED",
       "theorem_ids": [
         "GZRT-011",

@@ -124,7 +124,7 @@ The carry-first spelling is also exact:
 
 ```math
 \boxed{
-\bigl(\text{every Genuine zero annihilates the camera-three carry tilt}\bigr)
+\bigl(\text{every Genuine zero annihilates its transverse camera-three tilt}\bigr)
 \quad\Longleftrightarrow\quad
 \mathrm{RiemannHypothesis}.
 }
@@ -148,9 +148,12 @@ theorem riemannHypothesis_of_genuineZerosAnnihilateCarryTilt
     RiemannHypothesis
 ```
 
-This visible premise is the single remaining mathematical obligation. It may
-not be replaced by a certificate or structure whose field already assumes the
-same zero-to-tilt implication.
+Here the native operator has no off-shell coordinate: it already lives at
+`sigma = 1/2`. The tilt belongs to the Genuine continuation and measures its
+transverse displacement from that native shell. This visible premise is the
+single remaining mathematical obligation. It may not be replaced by a
+certificate or structure whose field already assumes the same scalar
+Genuine-zero-to-Genuine-tilt implication.
 
 See [the identity route](docs/IDENTITY_ROUTE.md), [the theorem
 map](docs/THEOREM_MAP.md), [the scope and frontier](docs/SCOPE_AND_FRONTIER.md),

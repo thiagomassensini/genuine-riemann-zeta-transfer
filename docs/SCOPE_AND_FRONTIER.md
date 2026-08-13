@@ -9,8 +9,8 @@
   nonvanishing;
 - Genuine zero confinement is equivalent to Mathlib's official
   `RiemannHypothesis`;
-- the proposition that every Genuine zero annihilates the fixed native carry
-  tilt is equivalent to Mathlib RH;
+- the proposition that every Genuine zero annihilates its transverse Genuine
+  tilt relative to the fixed native carry shell is equivalent to Mathlib RH;
 - a term proving that zero-to-tilt proposition promotes directly to Mathlib RH.
 
 ## Not kernel-checked here
@@ -49,7 +49,10 @@ valid conditional interfaces, not constructions of the field.
 
 ## Admissible next work
 
-A genuine closure must derive, for arbitrary `s` in the open strip,
+The native operator itself does not leave the critical shell. The variable
+tilt below belongs to the Genuine continuation and records departure from that
+native geometry. A genuine closure must derive, for arbitrary `s` in the open
+strip,
 
 ```math
 G(s)=0

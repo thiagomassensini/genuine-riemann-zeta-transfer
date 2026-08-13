@@ -9,8 +9,9 @@ The analytic identity transfers the zero predicate, but does not by itself
 locate zeros.  This file isolates the precise remaining statement and proves
 that it is equivalent to Mathlib's official `RiemannHypothesis`.
 
-Consequently any future proof that every Genuine zero annihilates the native
-carry tilt can be promoted to `RiemannHypothesis` by a short, transparent
+Consequently any future proof that every Genuine zero annihilates its
+transverse carry tilt relative to the native shell can be promoted to
+`RiemannHypothesis` by a short, transparent
 composition.  No such premise is silently manufactured here.
 -/
 
@@ -207,15 +208,17 @@ theorem genuineStrongNonvanishing_iff_riemannHypothesis :
   rw [← genuineZeroConfinement_iff_strongNonvanishing]
   exact genuineZeroConfinement_iff_riemannHypothesis
 
-/-- Carry-first final interface.  Saying that every Genuine zero annihilates
-the already-rigid camera-three carry tilt is exactly Mathlib RH. -/
+/-- Carry-first final interface.  The native operator already lives on the
+rigid shell `sigma = 1/2`; the tilt here is the transverse Genuine displacement
+away from that shell. Saying that every Genuine zero annihilates this
+camera-three Genuine tilt is exactly Mathlib RH. -/
 theorem genuineZerosAnnihilateCarryTilt_iff_riemannHypothesis :
     GenuineZerosAnnihilateCarryTilt 3 2 ↔ RiemannHypothesis := by
   rw [genuineZerosAnnihilateCarryTilt_three_two_iff_strongNonvanishing]
   exact genuineStrongNonvanishing_iff_riemannHypothesis
 
-/-- One-way promotion theorem ready to consume a future noncircular proof of
-the zero-to-tilt bridge. -/
+/-- One-way promotion theorem ready to consume a future noncircular proof that
+a scalar Genuine zero annihilates its own transverse tilt. -/
 theorem riemannHypothesis_of_genuineZerosAnnihilateCarryTilt
     (hTilt : GenuineZerosAnnihilateCarryTilt 3 2) :
     RiemannHypothesis :=
